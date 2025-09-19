@@ -15,7 +15,7 @@ public class Main {
         boolean exit=false;
         Scanner ent=new Scanner(System.in);
 
-        List<Book> bookList=BooksLoader.LoadBooks("src/bookList.txt");
+        List<Book> bookList=BooksLoader.LoadBooks("bookList.txt");
         List<Loan> loans = new ArrayList<>();
        
         

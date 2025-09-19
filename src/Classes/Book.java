@@ -49,7 +49,7 @@ public class Book {
     @Override
     public String toString() {
         
-        return "Id: " + book_id + "- Title: " + book_title + "- Author: " + book_author;
+        return "Id: " + book_id + "- Title: " + book_title + "- Author: " + book_author+"- Stock: "+book_stock;
     }
 
     public void remove_sock(){

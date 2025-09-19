@@ -8,7 +8,7 @@ public class BooksLoader {
     public static List<Book> LoadBooks(String pathFile){
         List<Book> books=new ArrayList<>();
 
-        try (BufferedReader buffer_reader=new BufferedReader(new FileReader("src/bookList.txt"))){
+        try (BufferedReader buffer_reader=new BufferedReader(new FileReader("bookList.txt"))){
             String line;
             while ((line=buffer_reader.readLine())!=null) {
 
