@@ -3,27 +3,35 @@ import Classes.User;
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Scanner;
-public class Loan {
-    User loan_user=new User(null, null);
-    private LocalDate loan_date;
-    private LocalDate return_date=loan_date.plusDays(8);
+import Classes.Book;
 
-    public Loan(User loan_user, LocalDate loan_date, LocalDate return_date) {
-        this.loan_user = loan_user;
+public class Loan {
+    private User user;
+    private List<Book> loan_Listbooks;
+    private LocalDate loan_date=LocalDate.now();
+    private LocalDate return_date;
+
+    public Loan(User user, List<Book> loan_Listbooks, LocalDate loan_date, LocalDate return_date) {
+        this.user = user;
+        this.loan_Listbooks = loan_Listbooks;
         this.loan_date = loan_date;
         this.return_date = return_date;
     }
 
-    public User getLoan_user() {
-        return loan_user;
+    public User getUser() {
+        return user;
     }
 
-    public void setLoan_user(User loan_user) {
-        this.loan_user = loan_user;
+    public void setUser(User user) {
+        this.user = user;
     }
 
+    public List<Book> getLoan_Listbooks() {
+        return loan_Listbooks;
+    }
 
-    public void setLoan_user_name(String loan_user_name) {
+    public void setLoan_Listbooks(List<Book> loan_Listbooks) {
+        this.loan_Listbooks = loan_Listbooks;
     }
 
     public LocalDate getLoan_date() {
@@ -44,13 +52,29 @@ public class Loan {
 
     @Override
     public String toString() {
-        return "User= " + loan_user + ", Loan Date= " + loan_date + ", Return Date= " + return_date + "]";
+        return "User=" + user + "\nBooks=" + loan_Listbooks + "\nLoan Date= " + loan_date
+                + "\nReturn Date= " + return_date+"\n";
     }
 
+    
 
+    
     
 
 
     
+
+    
+
+   
+    
+    
+    
+
 
 }
+    
+
+
+    
+
